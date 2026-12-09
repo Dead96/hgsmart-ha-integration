@@ -1,6 +1,6 @@
-# HG Smart — Reverse-engineered API (Kibble Dispenser)
+# HoneyGuardian — Reverse-engineered API (Kibble Dispenser)
 
-Documentation obtained by capturing traffic (HTTP Toolkit) from the HG Smart app. Proprietary backend, not directly Tuya Cloud — no HMAC signature required, only a JWT Bearer token.
+Documentation obtained by capturing traffic (HTTP Toolkit) from the HoneyGuardian app. Proprietary backend, not directly Tuya Cloud — no HMAC signature required, only a JWT Bearer token.
 
 **Base URL**: `https://hgsmart.net/hsapi`
 

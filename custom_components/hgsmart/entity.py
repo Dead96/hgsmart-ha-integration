@@ -16,7 +16,7 @@ from .coordinator import HGSmartDeviceCoordinator
 
 
 class HGSmartDeviceEntity(CoordinatorEntity[HGSmartDeviceCoordinator]):
-    """Base entity tied to a single HG Smart device and its own coordinator."""
+    """Base entity tied to a single HoneyGuardian device and its own coordinator."""
 
     _attr_has_entity_name = True
 
@@ -41,8 +41,8 @@ class HGSmartDeviceEntity(CoordinatorEntity[HGSmartDeviceCoordinator]):
         info = self.device_raw_info
         return DeviceInfo(
             identifiers={(DOMAIN, self._device_id)},
-            name=info.get("name") or "HG Smart Dispenser",
-            manufacturer="HG Smart",
+            name=info.get("name") or "HoneyGuardian Dispenser",
+            manufacturer="HoneyGuardian",
             model=info.get("capacityModel") or info.get("type"),
             sw_version=info.get("fwVersion"),
         )

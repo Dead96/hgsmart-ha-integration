@@ -1,4 +1,4 @@
-"""Minimal async client for the reverse-engineered HG Smart cloud API.
+"""Minimal async client for the reverse-engineered HoneyGuardian (HG Smart) cloud API.
 
 Mirrors the app's own session handling: log in once, reuse the access
 token for its ~2h lifetime, and refresh it via `/oauth/refreshToken`

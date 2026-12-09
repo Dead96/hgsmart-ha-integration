@@ -1,4 +1,4 @@
-"""The HG Smart (kibble dispenser) integration."""
+"""The HoneyGuardian (kibble dispenser) integration."""
 from __future__ import annotations
 
 from datetime import timedelta

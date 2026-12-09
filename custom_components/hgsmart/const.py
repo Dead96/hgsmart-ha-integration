@@ -1,4 +1,4 @@
-"""Constants for the HG Smart integration."""
+"""Constants for the HoneyGuardian integration."""
 from datetime import timedelta
 
 from homeassistant.const import Platform
@@ -7,7 +7,7 @@ DOMAIN = "hgsmart"
 
 BASE_URL = "https://hgsmart.net/hsapi"
 
-# Fixed values hardcoded in the HG Smart app itself, sent with every login.
+# Fixed values hardcoded in the HoneyGuardian (HG Smart) app itself, sent with every login.
 CLIENT_ID = "r3ptinrmmsl9rnlis6yf"
 CLIENT_SECRET = "ss9Ytzb4gSceaPhwhKteAPLiVP4pmU8zxLEcWuscM6Vsnj7wMt"
 

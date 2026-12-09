@@ -2,8 +2,8 @@
   "config": {
     "step": {
       "user": {
-        "title": "HG Smart",
-        "description": "Enter your HG Smart account credentials (the same used in the app).",
+        "title": "HoneyGuardian",
+        "description": "Enter your HoneyGuardian account credentials (the same used in the app).",
         "data": {
           "username": "Email",
           "password": "Password"
@@ -12,7 +12,7 @@
     },
     "error": {
       "invalid_auth": "Invalid email or password.",
-      "cannot_connect": "Could not reach the HG Smart server.",
+      "cannot_connect": "Could not reach the HoneyGuardian server.",
       "unknown": "Unexpected error."
     },
     "abort": {

@@ -24,7 +24,7 @@ STEP_USER_DATA_SCHEMA = vol.Schema(
 
 
 class HGSmartConfigFlow(ConfigFlow, domain=DOMAIN):
-    """Handle a config flow for HG Smart."""
+    """Handle a config flow for HoneyGuardian."""
 
     VERSION = 1
 
@@ -48,7 +48,7 @@ class HGSmartConfigFlow(ConfigFlow, domain=DOMAIN):
             except HGSmartConnectionError:
                 errors["base"] = "cannot_connect"
             except Exception:  # noqa: BLE001
-                _LOGGER.exception("Unexpected error during HG Smart login")
+                _LOGGER.exception("Unexpected error during HoneyGuardian login")
                 errors["base"] = "unknown"
             else:
                 await self.async_set_unique_id(user_input[CONF_USERNAME].lower())

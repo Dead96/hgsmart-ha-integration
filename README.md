@@ -1,19 +1,19 @@
-# HGSmart Home Assistant Integration (unofficial)
+# HoneyGuardian Home Assistant Integration (unofficial)
 
-Custom integration for the HG Smart kibble dispenser (e.g. model S30D),
+Custom integration for the HoneyGuardian kibble dispenser (e.g. model S30D),
 based on the reverse-engineered cloud API documented in
 [`docs/hgsmart_api.md`](docs/hgsmart_api.md).
 
 ## Disclaimer
 
-Unofficial project, not affiliated with or supported by HG Smart/Honeyguardian.
+Unofficial project, not affiliated with or supported by HoneyGuardian.
 The API was reverse-engineered by capturing the official app's traffic
 (HTTP Toolkit), not from public documentation: it can change or break
 without notice. No guarantees: use it knowing it controls a pet food
 dispenser.
 
 **Tested devices**: so far this integration has only been tested against a
-**Honey Guardian S305D**. Other HG Smart/Honeyguardian devices exposed by
+**HoneyGuardian S305D**. Other HoneyGuardian devices exposed by
 the same account/API (different `type`/`capacityModel` values) should
 appear and expose the same entities, but their behavior is **not
 guaranteed** — please open an issue if you try it on another model and it
@@ -22,7 +22,7 @@ does or doesn't work.
 ## What it does
 
 - **Config flow**: from *Settings → Devices & services → Add integration →
-  HG Smart*, enter your account email and password (the same ones used in
+  HoneyGuardian*, enter your account email and password (the same ones used in
   the app). The login is validated immediately.
 - **Automatic discovery**: after login, every device found on the account
   is created. Every 5 minutes (fixed, not configurable) the integration
@@ -57,7 +57,7 @@ does or doesn't work.
   - **Configuration**: `switch` Child lock (state read back from the
     device on every poll — `GET .../attribute/{deviceId}`'s `child` field,
     see [`docs/hgsmart_api.md`](docs/hgsmart_api.md) §8 — not just assumed:
-    if toggled from the HG Smart app or a button on the dispenser itself,
+    if toggled from the HoneyGuardian app or a button on the dispenser itself,
     this switch picks that up on the next poll); `number` Update interval
     (1–1440 minutes, default 5) — how often *this device's* own status is
     polled, effective immediately with no restart required, separate from
@@ -94,7 +94,7 @@ a fresh token and retries that one call automatically, once.
 1. HACS → ⋮ (top-right menu) → **Custom repositories**.
 2. Add `https://github.com/Dead96/hgsmart-ha-integration` as an
    **Integration**.
-3. Find **"HGSmart (Unofficial)"** in HACS and install it.
+3. Find **"HoneyGuardian (Unofficial)"** in HACS and install it.
 4. Restart Home Assistant.
 
 ### Option B: Manual copy
@@ -107,7 +107,7 @@ a fresh token and retries that one call automatically, once.
 ### Adding the integration
 
 *Settings → Devices & services → Add integration* → search for
-**"HGSmart"** → enter your email and password.
+**"HoneyGuardian"** → enter your email and password.
 
 ## Debug
 
